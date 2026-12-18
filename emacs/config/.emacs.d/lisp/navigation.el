@@ -54,8 +54,8 @@
   :custom
   (corfu-cycle t)                ; Allows cycling through candidates
   (corfu-auto t)                 ; Enable auto-completion popup window
-  (corfu-auto-prefix 2)          ; Minimum numeric characters before popup shows
-  (corfu-auto-delay 0.3)         ; Tiny delay before menu pops up for speed
+  (corfu-auto-prefix 3)          ; Minimum numeric characters before popup shows
+  (corfu-auto-delay 0.5)         ; Tiny delay before menu pops up for speed
   (corfu-quit-at-boundary 'separator) ; Never quit completion at space/separator
 
   :init
