@@ -10,7 +10,7 @@ curl -sL https://raw.githubusercontent.com/caifs-org/caifs/refs/heads/main/insta
 
 echo "Installing dotfiles"
 git clone https://github.com/vasdee/dotfiles.git -C ~/code/private/github/vasdee/
-cd ~/code/private/github/vasdee/dotfiles || exit
+cd ~/code/private/github/vasdee/dotfiles/dots || exit
 ln -s "${PWD}" ~/.local/share/caifs-collections/dotfiles
 
 echo "installing essentials...."

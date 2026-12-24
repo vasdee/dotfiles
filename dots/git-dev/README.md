@@ -5,8 +5,8 @@ but no extra configuration.
 
 This git-dev target adds nice configuration, intended for a dev workflow
 
-`~/.gitconfig-work`
-`~/.gitconfig-private`
+`~/.config/git/work`
+`~/.config/git/private`
 
 ## Workflow
 
